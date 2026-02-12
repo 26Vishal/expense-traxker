@@ -105,7 +105,7 @@ expenses.category_id → categories.id
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/your-username/expense-tracker.git
+git clone (https://github.com/26Vishal/expense-traxker)
 cd expense-tracker
 ```
 
